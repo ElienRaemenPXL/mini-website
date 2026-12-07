@@ -243,9 +243,9 @@ h1 {
 
 img {
     filter: sepia(1) hue-rotate(170deg) brightness(85%) contrast(125%);
-    transition: 0.5s;
+    transition: 1s;
 }
 img:hover {
     filter: none;
-    transition: 0.5s;
+    transition: 1s;
 }
