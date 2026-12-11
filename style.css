@@ -47,7 +47,7 @@ div.menu {
 }
 div.menu h2 {
     font-weight: bold;
-    margin-left: 5.75rem;
+    margin-left: 3rem;
     color: #003253;
 }
 div.contact {
@@ -131,14 +131,15 @@ div.content {
     box-shadow: 0 4px 10px #006FB950;
 }
 
-@media screen and (min-width: 900px) {
-    div.mobilemenu {
+@media screen and (min-width: 850px) {
+    div.mobilemenu, div.mobilecontact {
         display:none;
     }}
 
-div.mobilemenu ul {
+div.mobilemenu ul, div.mobilecontact ul {
     width:100%;
     display:flex;
+    z-index: 9;
     flex-direction: row;
     justify-content: center;
     margin: 0 auto;
@@ -148,7 +149,7 @@ div.mobilemenu ul {
 }
 
 
-div.mobilemenu ul li {
+div.mobilemenu ul li, div.mobilecontact ul li {
     list-style-type: none;
     background-color: #003253;
     display: inline;
@@ -157,24 +158,27 @@ div.mobilemenu ul li {
     padding: 0.5rem 1rem;
     box-shadow: 0 4px 10px #006FB950;
 }
+div.mobilecontact ul li {
+    background-color: #006FB9;
+}
 
-div.mobilemenu ul li {
+div.mobilemenu ul li, div.mobilecontact ul li {
     color: white;}
-div.mobilemenu ul li a {
+div.mobilemenu ul li a, div.mobilecontact ul li a {
     color: white;
     text-decoration: none;
 }
-div.mobilemenu ul li a:hover{
+div.mobilemenu ul li a:hover, div.mobilecontact ul li a:hover {
     color: #90E0EF;
 }
-div.mobilemenu ul li a:active{
+div.mobilemenu ul li a:active, div.mobilecontact ul li:active {
     color: cyan;
 }
 @media screen and (max-width: 410px) {
-    div.mobilemenu ul {
+    div.mobilemenu ul, div.mobilecontact ul {
         gap: 0.5rem;
     }
-    div.mobilemenu ul li {
+    div.mobilemenu ul li, div.mobilecontact ul li {
         padding: 0.5rem;
     }}
 
@@ -192,33 +196,30 @@ h1 {
     box-shadow: 0 4px 10px #006FB950;
 }
 
-@media screen and (max-width: 899px) {
-    div.mobilemenu {
+@media screen and (max-width: 849px) {
+    div.mobilemenu, div.mobilecontact {
         display: flex;
     }
-    div.menu {
+    div.menu, div.contact {
         display: none;
     }
     div.contact li {
-        border: 2px solid #003253;
         box-shadow: 0 4px 10px #006FB950;
     }
     div.contact h2 {
         color: white;
     }
     div.all {
-        width: 100%;
+        width: 95%;
         background-image: radial-gradient(circle, #FFFFFF00, #FFFFFF00);
         position: absolute;
         padding: 0.5rem;
         height: 100%;
         border-radius: 0;
-        top: 2rem;
-        left: 0;
+        top: 7rem;
+        justify-content: flex-start;
     }
-    .content {
-        margin: 0;
-    }}
+   }
 
 img {
     filter: sepia(1) hue-rotate(170deg) brightness(85%) contrast(125%);
@@ -227,4 +228,19 @@ img {
 img:hover {
     filter: none;
     transition: 1s;
+}
+@media screen and (max-width: 520px) {
+    div.mobilemenu, div.mobilecontact, div.mobilemenu ul, div.mobilecontact ul, div.mobilecontact ul li, div.mobilemenu ul li {
+        gap: 0;
+        margin: -5px 0 -5px 0;
+    }
+    div.mobilemenu ul, div.mobilecontact ul {
+        width: 100%;
+    }
+div.all {
+    margin-top: 0rem;
+}
+h1 {
+    font-size: 3rem;
+}
 }
