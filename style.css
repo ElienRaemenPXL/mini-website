@@ -2,8 +2,6 @@ body {
     background-image: url("cloudsBackground.jpg");
     background-size: cover;
     box-sizing: border-box;
-    padding: 0;
-    margin: 0;
 }
 /*html {
     cursor: url("cursor.png"), auto;
@@ -12,100 +10,128 @@ a {
     cursor: url("othercursor.png"), auto;
 }*/
 
-@font-face {
-    font-family: Vanosky;
-    src: url(Vanosky.otf);
-}
 ::-moz-selection {
-    background-color: #00ffff90;
+    background-color: #90E0EF;
     color: white;
-    text-shadow: 0 0 5px #0077FF;
+    text-shadow: 0 0 5px #006FB9;
 }
 
 ::selection {
-    background-color: #00ffff90;
+    background-color: #90E0EF;
     color: white;
-    text-shadow: 0 0 5px #0077FF;
+    text-shadow: 0 0 5px #006FB9;
 }
 * {
-    font-family: Pixelify Sans, monospace;
+    font-family: Jura, monospace;
     font-size: 16px;
 }
-.all {
-    background-image: radial-gradient(circle, #FFFFFF50, #FFFFFF90);
+p {
+    color: white;}
+div.all {
+    background-image: radial-gradient(circle, #FFFFFF, #FFFFFF90);
     border-radius: 2rem;
     width: 65%;
     justify-content: space-between;
     display: flex;
     flex-direction: column;
     padding: 2rem;
-    margin: 1.5rem auto;
+    margin: 2rem auto;
     backdrop-filter: blur(1px);
 }
-
 div.menu {
     position: fixed;
+    left: -1rem;
     border-radius:2rem;
-    margin: 1rem;
-    margin-top: 0;
     width: 5rem;
     height: 27rem;
 }
-
+div.menu h2 {
+    font-weight: bold;
+    margin-left: 5.75rem;
+    color: #003253;
+}
+div.contact {
+    position: fixed;
+    border-radius:2rem;
+    width: 5rem;
+    height: 27rem;
+    right: 7rem;
+    bottom: -8rem;
+}
+div.contact h2 {
+    text-align: right;
+    width: 10rem;
+    color: #006FB9;
+}
 h2 {
-    font-family: Vanosky;
     font-size: 1.2rem;
-    color: #03506F;
+    color: white;
 }
 
 div.menu ul {
-    color: #CCCCCC;
+    margin-top: 0;
+    color: white;
     list-style-type: none;
 }
 
 div.menu ul li {
-    background-color: #03506F;
+    background-color: #003253;
     border-radius: 1.5rem;
     text-align: center;
     padding: 1rem;
     margin: 0 0 1rem 0;
     width: 5rem;
+    box-shadow: 0 4px 10px #006FB950;
 }
 
-div.menu ul li:nth-child(odd) {
-    background-color: #040D3D;
-    color: #BBBBBB;
-}
 div.menu ul li a {
-    color: #CCCCCC;
+    color: white;
     text-decoration: none;
 }
-div.menu ul li:nth-child(odd) a:link {
-    color: #BBBBBB;
-}
 div.menu ul li a:hover {
-    color: #099E9E;
-}
-div.menu ul li:nth-child(odd) a:hover {
-    color: #03506F;
+    color: #90E0EF;
 }
 div.menu ul li a:active {
     color: cyan;
 }
-div.menu ul li:nth-child(odd) a:active {
+div.contact ul {
+    margin-top: 0;
+    margin-left: -2.5rem;
+    color: white;
+    list-style-type: none;
+}
+
+div.contact ul li {
+    background-color: #006FB9;
+    border-radius: 1.5rem;
+    text-align: center;
+    padding: 1rem;
+    margin: 0 0 1rem 3.5rem;
+    width: 5rem;
+    box-shadow: 0 4px 10px #006FB950;
+}
+
+div.contact ul li a {
+    color: white;
+    text-decoration: none;
+}
+div.contact ul li a:hover {
+    color: #90E0EF;
+}
+div.contact ul li a:active {
     color: cyan;
 }
 
-
 div.content {
-    background-image: linear-gradient(to right, #040D3D, #03506F);
-    color: #BBBBBB;
+    background-image: linear-gradient(to top, #006FB9, #003253);
+    color: white;
     border-radius: 2rem;
     padding: 1rem;
     margin: 1rem;
+    box-shadow: 0 4px 10px #006FB950;
 }
 
-@media screen and (min-width: 786px) {
+@media screen and (min-width: 900px) {
     div.mobilemenu {
         display:none;
     }}
@@ -115,51 +141,35 @@ div.mobilemenu ul {
     display:flex;
     flex-direction: row;
     justify-content: center;
-    position: fixed;
-    margin: 1rem;
+    margin: 0 auto;
     padding: 1rem;
     gap: 1rem;
     flex-wrap: wrap;
-    left: 0;
-    top: 0;
 }
 
 
 div.mobilemenu ul li {
     list-style-type: none;
-    background-color: #03506F;
+    background-color: #003253;
     display: inline;
     border-radius: 1.5rem;
     text-align: center;
     padding: 0.5rem 1rem;
+    box-shadow: 0 4px 10px #006FB950;
 }
 
 div.mobilemenu ul li {
-    color: #CCCCCC;}
-div.mobilemenu ul li:nth-child(even) {
-    background-color: #040D3D;
-}
-div.mobilemenu ul li:nth-child(even){
-    color: #BBBBBB;
+    color: white;}
+div.mobilemenu ul li a {
+    color: white;
     text-decoration: none;
 }
 div.mobilemenu ul li a:hover{
-    color: #099E9E;
-    text-decoration: none;
-}
-div.mobilemenu ul li:nth-child(even) a:hover{
-    color: #03506F;
-    text-decoration: none;
+    color: #90E0EF;
 }
 div.mobilemenu ul li a:active{
     color: cyan;
-    text-decoration: none;
 }
-div.mobilemenu ul li:nth-child(even) a:active{
-    color: cyan;
-    text-decoration: none;
-}
-
 @media screen and (max-width: 410px) {
     div.mobilemenu ul {
         gap: 0.5rem;
@@ -168,77 +178,46 @@ div.mobilemenu ul li:nth-child(even) a:active{
         padding: 0.5rem;
     }}
 
-div.button {                                                                  /*link buttons*/
-    display: inline-block;
-    background-image: linear-gradient(to top, #03506F, #099E9E);
-    border-radius: 2rem;
-    border: solid 2px #040D3D;
-    width: 7rem;
-    margin: 0.8rem;
-    margin-top: 0rem;
-}
-
-div.button p {
-    text-align: center;
-    color: #BBBBBB;
-    margin: 0.5rem;
-}
-
-div.button p a {
-    color: #CCCCCC;
-    text-decoration: none;
-}
-div.button p a:hover {
-    color: #A39B86;
-}
-div.button p a:active {
-    color: cyan;
-}
-
-main {
-    display: flex;
-    flex-direction: column;
-    gap: 1rem;
-    width: 75%;
-    overflow-y: scroll;
-    scrollbar-width: none;
-}
-
 h1 {
-    font-family: "Vanosky";
     font-size: 5rem;
+    font-weight: bolder;
     text-align:center;
     align-self: center;
-    color: white;
-    background-image: linear-gradient(to bottom, #03506F, #099E9E);
+    color: #003253;
+    text-shadow: 1px 0 white, 0 1px white, -1px 0 white, 0 -1px white, -1px -1px white, -1px 1px white, 1px -1px white, 1px 1px white;
+    background-image: linear-gradient(to bottom, #006FB9, #90E0EF, #E2FCFF);
     border-radius: 2rem;
     margin: 1rem;
     padding: 1rem;
+    box-shadow: 0 4px 10px #006FB950;
 }
 
-@media screen and (max-width: 1080px) {
-    div.all {
-        width: 90%;
-    }}
-@media screen and (max-width: 785px) {
+@media screen and (max-width: 899px) {
+    div.mobilemenu {
+        display: flex;
+    }
     div.menu {
         display: none;
     }
+    div.contact li {
+        border: 2px solid #003253;
+        box-shadow: 0 4px 10px #006FB950;
+    }
+    div.contact h2 {
+        color: white;
+    }
     div.all {
         width: 100%;
+        background-image: radial-gradient(circle, #FFFFFF00, #FFFFFF00);
         position: absolute;
         padding: 0.5rem;
         height: 100%;
         border-radius: 0;
-        top: 0;
+        top: 2rem;
         left: 0;
     }
-    main {
-        width: 100%;
-        padding-top: 5rem;
-    }
     .content {
-        margin: 0rem;
+        margin: 0;
     }}
 
 img {
