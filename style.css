@@ -3,12 +3,6 @@ body {
     background-size: cover;
     box-sizing: border-box;
 }
-/*html {
-    cursor: url("cursor.png"), auto;
-}
-a {
-    cursor: url("othercursor.png"), auto;
-}*/
 
 ::-moz-selection {
     background-color: #90E0EF;
@@ -224,10 +218,12 @@ h1 {
 img {
     filter: sepia(1) hue-rotate(170deg) brightness(85%) contrast(125%);
     transition: 1s;
+    height: 100%;
+    border-radius: 1rem;
 }
 img:hover {
     filter: none;
-    transition: 1s;
+    transition: 0.5s;
 }
 @media screen and (max-width: 520px) {
     div.mobilemenu, div.mobilecontact, div.mobilemenu ul, div.mobilecontact ul, div.mobilecontact ul li, div.mobilemenu ul li {
@@ -238,8 +234,15 @@ img:hover {
         width: 100%;
     }
 div.all {
-    margin-top: 0rem;
+    margin-top: 0;
 }
 h1 {
     font-size: 3rem;
 }}
+.afbeeldingen {
+    display: flex;
+    flex-direction: row;
+    height: 15rem;
+    padding: 0 auto;
+    justify-content: space-between;
+}
