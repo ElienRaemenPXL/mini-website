@@ -1,5 +1,5 @@
 Gebruikte bronnen:  
-https://www.w3schools.com/
+https://www.w3schools.com/ voor allerlei specifieke zaken
 
 Verwerkte feedback:  
 Ik heb de navigatieknoppen en titels een uitlijn gegeven zodat ze minder met de achtergrond blenden, alle titels en knoppen laten beginnen met hoofdletters, de actieve pagina op desktop minder contrast gegeven op de navigatiebalk, en de contact knoppen target="_blank"s gegeven.  
