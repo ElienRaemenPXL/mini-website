@@ -1,5 +1,7 @@
 Gebruikte bronnen:  
-https://www.w3schools.com/ voor allerlei specifieke zaken
+* https://www.w3schools.com/ voor specifieke stukjes code .css en .html
+* https://css-tricks.com/snippets/css/a-guide-to-flexbox/ voor eigenschappen .css flexboxes
+* Geen AI gebruikt
 
 Verwerkte feedback:  
 Ik heb de navigatieknoppen en titels een uitlijn gegeven zodat ze minder met de achtergrond blenden, alle titels en knoppen laten beginnen met hoofdletters, de actieve pagina op desktop minder contrast gegeven op de navigatiebalk, en de contact knoppen target="_blank"s gegeven.  

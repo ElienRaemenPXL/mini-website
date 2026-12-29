@@ -124,10 +124,19 @@ div.content {
     margin: 1rem;
     box-shadow: 0 4px 10px #00325350;
 }
+footer {
+    display: flex;
+    min-width: 100%;
+    height: 2rem;
+    align-self: center;
+    justify-content: space-between;
+}
+footer p {
+    color: white;
+    margin: 1rem;
+    text-shadow: 0.5px 0 #003253, 0 0.5px #003253, -0.5px 0 #003253, 0 -0.5px #003253, -0.5px -0.5px #003253, -0.5px 0.5px #003253, 0.5px -0.5px #003253, 0.5px 0.5px #003253;
+}
 @media screen and (min-width: 850px) {
-    body {
-        background-size: cover;
-    }
     .mobilemenu, .mobilecontact {
         display:none;
     }
@@ -198,13 +207,15 @@ h1 {
     div.all {
         width: 95%;
         background-image: radial-gradient(circle, #FFFFFF00, #FFFFFF00);
-        position: absolute;
         padding: 0.5rem;
         height: 100%;
         border-radius: 0;
         justify-content: flex-start;
         margin-top: 0;
-        margin-bottom: 10rem;
+        backdrop-filter: blur(0px);
+    }
+    footer {
+        z-index: 99;
     }
    }
 img {

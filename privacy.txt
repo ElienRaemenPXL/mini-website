@@ -1,6 +1,11 @@
-De website verzamelt geen gegevens.
+Gegevens:
+> Deze website verzamelt geen gegevens en doet niet aan click tracking of link tracking.
 
-De afbeeldingen op de projectpagina zijn door mij gemaakt.
+Afbeeldingen:
+> De afbeeldingen op de projectpagina zijn door mij gemaakt.
+> De achtergrondafbeelding is een gratis afbeelding: https://www.pexels.com/nl-nl/foto/indringende-cumulonimbus-wolken-tegen-de-blauwe-lucht-38520121/
+  Licentie: https://www.pexels.com/nl-NL/license/
 
-De achtergrondafbeelding is een gratis afbeelding: https://www.pexels.com/nl-nl/foto/indringende-cumulonimbus-wolken-tegen-de-blauwe-lucht-38520121/
-Licentie voor pexels.com afbeeldingen: https://www.pexels.com/nl-NL/license/
+Andere bronnen:
+> https://www.w3schools.com/
+> https://css-tricks.com/snippets/css/a-guide-to-flexbox/
